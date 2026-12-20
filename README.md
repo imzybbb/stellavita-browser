@@ -64,4 +64,4 @@ python stellavita_browser.py --cli dl <远程目录> <本地目录> --jobs 8  # 
 
 ## 📄 License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0)
